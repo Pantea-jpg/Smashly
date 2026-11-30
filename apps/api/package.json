@@ -61,7 +61,7 @@
     "@tw/config": "workspace:*",
     "@types/cors": "2.8.19",
     "@types/express": "5.0.6",
-    "@types/node": "24.19.2",
+    "@types/node": "26.6.11",
     "@types/nodemailer": "8.0.2",
     "@types/pg": "8.23.1",
     "@types/supertest": "7.2.1",
