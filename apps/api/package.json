@@ -57,7 +57,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@testcontainers/postgresql": "12.2.2",
+    "@testcontainers/postgresql": "12.2.3",
     "@tw/config": "workspace:*",
     "@types/cors": "2.8.19",
     "@types/express": "5.0.6",
@@ -71,7 +71,7 @@
     "pino-pretty": "13.2.0",
     "socket.io-client": "4.8.4",
     "supertest": "7.3.2",
-    "tsx": "4.23.15",
-    "vitest": "5.1.1"
+    "tsx": "4.23.16",
+    "vitest": "5.1.2"
   }
 }
